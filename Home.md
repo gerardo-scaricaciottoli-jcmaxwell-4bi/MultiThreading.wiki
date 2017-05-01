@@ -20,7 +20,7 @@ e si può avviare con **nomeThread.start();**
 
 per avere la possibilità di utilizzare numeri casuali si usa il metodo **Math.random()**.
 
-si possono sorteggiare numeri random nel seguente modo **int nomeVar=minimo+(int)(Math.random()*massimo);**
+si possono sorteggiare numeri random nel seguente modo int nomeVar=minimo+(int)(Math.random()*massimo);
           
 # utilizzo di @Override
 
