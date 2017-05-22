@@ -5,7 +5,7 @@ concetti appresi:
 - thread
 - numeri random
 - @Override
--monitor e synchronized
+- monitor e synchronized
  
 # cosa è un thread
 
@@ -29,7 +29,7 @@ la notazione **@Override** serve per sovrascrivere un metodo che è stato eredit
 
 fare l'ovveride di un metodo significa ignorare le azioni di quel metodo nella classe padre e scrivere nuove istruzioni da eseguire nella classe figlio. 
 
-#cosa è un monitor 
+# cosa è un monitor 
 
 un **monitor** (non lo schermo del computer) è in java una classe nella quale si possono istnziare oggetti i quali permetteranno l'utilizzo di un solo thread alla volta; e per fare ciò il metodo deve essere di tipo **synchronized**.
 
