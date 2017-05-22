@@ -5,6 +5,7 @@ concetti appresi:
 - thread
 - numeri random
 - @Override
+-monitor e synchronized
  
 # cosa è un thread
 
@@ -27,3 +28,9 @@ si possono sorteggiare numeri random nel seguente modo int nomeVar=minimo+(int)(
 la notazione **@Override** serve per sovrascrivere un metodo che è stato ereditato da una classe o implementato da una interfaccia.
 
 fare l'ovveride di un metodo significa ignorare le azioni di quel metodo nella classe padre e scrivere nuove istruzioni da eseguire nella classe figlio. 
+
+#cosa è un monitor 
+
+un **monitor** (non lo schermo del computer) è in java una classe nella quale si possono istnziare oggetti i quali permetteranno l'utilizzo di un solo thread alla volta; e per fare ciò il metodo deve essere di tipo **synchronized**.
+
+un **metodo synchronized** è definito un metodo "vitale" per il funzionamento del sistema operativo per cui gli oggetti presenti nel monitor saranno utilizzati da un thread alla volta per non creare conflitti.
