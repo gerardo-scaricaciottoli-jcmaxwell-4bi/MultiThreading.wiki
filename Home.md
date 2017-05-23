@@ -34,3 +34,11 @@ fare l'ovveride di un metodo significa ignorare le azioni di quel metodo nella c
 un **monitor** (non lo schermo del computer) è in java una classe nella quale si possono istnziare oggetti i quali permetteranno l'utilizzo di un solo thread alla volta; e per fare ciò il metodo deve essere di tipo **synchronized**.
 
 un **metodo synchronized** è definito un metodo "vitale" per il funzionamento del sistema operativo per cui gli oggetti presenti nel monitor saranno utilizzati da un thread alla volta per non creare conflitti.
+
+# prove
+
+**prova del codice con il metodo synchronized**
+![](http://i63.tinypic.com/28r2kq0.png)
+
+**prova del codice senza il metodo synchronized**
+!![](http://i65.tinypic.com/iz6dsp.png)
